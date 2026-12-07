@@ -39,8 +39,6 @@ images = true
 files = true
 # 对方自带的、只读的工具（搜索、抓网页、思考）照实画成供应商侧工具；名字照 agent 报的，常见的几个写在这里。
 hosted = ["WebSearch", "WebFetch", "search_web", "google_web_search", "web_fetch", "search", "fetch", "think"]
-# 头一次用到要下载、装 agent，有的 agent 不流思考的字：空闲时限放宽。
-quiet_secs = 600
 
 [providers.acp]
 name = { en = "ACP agents", zh = "ACP 智能体" }
